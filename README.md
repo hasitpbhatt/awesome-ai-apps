@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 155 AI apps across 11 categories**
+**Total: 156 AI apps across 11 categories**
 
 ## Contents
 
@@ -117,6 +117,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Leonardo AI](https://leonardo.ai/)**: Production-grade image generation with custom models.
 - **[Magnific](https://www.magnific.ai/)**: AI upscaler and enhancer that adds creative high-res detail.
 - **[Midjourney](https://www.midjourney.com/)**: Renowned for highly artistic, striking images from text prompts.
+- **[Nor Canvas](https://norcanvas.com/)**: Hosted infinite-canvas workbench for generating, connecting, and recombining AI images, text, and short videos.
 - **[PhotoRoom](https://www.photoroom.com/)**: Removes backgrounds and generates product shots from your phone.
 - **[Pixlr](https://pixlr.com/)**: Online photo editor with AI cutout, generative fill, and background removal.
 - **[Rao Edits](https://raoedits.top/)**: Web platform for text-to-image generation and reference-image editing.
