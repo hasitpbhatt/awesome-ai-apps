@@ -200,6 +200,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Agent QA](https://github.com/vostride/agent-qa)**: AI QA agent for natural-language web and mobile tests with persistent test memory.
 - **[Browser Use](https://browser-use.com/)**: Open-source AI agents that control real browsers.
 - **[Dify](https://dify.ai/)**: Open-source LLM app platform with visual workflows and RAG.
+- **[Flatzer](https://flatzer.com/en)**: AI agent for small businesses that answers customers on the website, WhatsApp and Telegram, books appointments and hands the conversation to a person when needed.
 - **[Flowise](https://flowiseai.com/)**: Open-source drag-and-drop builder for LLM agents.
 - **[Gumloop](https://www.gumloop.com/)**: AI agent builder for marketing, sales, and ops workflows.
 - **[JuzPost](https://www.juzpost.com/)**: Social media scheduler that drafts and schedules posts from inside ChatGPT and Claude through its plugin and MCP server.
