@@ -49,6 +49,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Aider](https://aider.chat/)**: Open-source terminal pair programmer that edits code in your git repo.
 - **[Antigravity](https://antigravity.google/)**: Google's AI-powered IDE where agents plan, write, run, and test code.
 - **[Bolt.new](https://bolt.new/)**: In-browser AI app builder that generates, runs, and deploys full-stack apps.
+- **[Buddy Sandboxes](https://buddy.works/sandboxes)**: Isolated Ubuntu machines in the Buddy.Works cloud where coding agents install, build and run code, with a persistent disk, public endpoints and Claude Code preinstalled.
 - **[Claude Code](https://docs.anthropic.com/en/docs/claude-code)**: Anthropic's terminal-first agentic coding tool for whole repositories.
 - **[Cline](https://cline.bot/)**: Open-source AI coding agent for VS Code with human-approved edits and MCP support.
 - **[CodeRabbit](https://coderabbit.ai/)**: AI code review that summarizes PRs and suggests improvements.
