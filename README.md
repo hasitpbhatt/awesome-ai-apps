@@ -99,6 +99,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Jenni AI](https://jenni.ai/)**: Research and writing assistant tailored for academic papers.
 - **[QuillBot](https://quillbot.com/)**: Paraphrasing, summarizing, and grammar tool for students and writers.
 - **[Sudowrite](https://www.sudowrite.com/)**: Creative writing assistant built for fiction writers.
+- **[Unive AI](https://unive.ai)**: AI admissions tutor for US college applicants that reviews the whole application, grades essays, estimates admission chances and finds scholarships.
 - **[Wordtune](https://www.wordtune.com/)**: AI tool that rewrites and refines sentences for clarity and tone.
 - **[Writer](https://writer.com/)**: AI writing platform for business teams with style guides.
 - **[Writesonic](https://writesonic.com/)**: AI writing for articles, ads, landing pages, and chat.
