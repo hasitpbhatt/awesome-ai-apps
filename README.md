@@ -165,6 +165,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 ## AI Productivity & Knowledge
 
 - **[Beautiful.ai](https://www.beautiful.ai/)**: AI presentation design that auto-formats slides as you build.
+- **[CareerBoom](https://careerboom.ai/)**: AI job-search workspace for job matching, ATS resume and cover letter tailoring, application tracking, and approved auto-apply, with a hosted MCP server.
 - **[DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)**: Free, source-available (PolyForm Shield) native design app, built in Rust, that opens and saves .fig files, runs your own coding agent on the open file, and ships an MCP server.
 - **[Fathom](https://fathom.video/)**: Free AI notetaker that joins Zoom/Meet/Teams and summarizes.
 - **[Fireflies.ai](https://fireflies.ai/)**: AI notetaker across video-conferencing platforms.
