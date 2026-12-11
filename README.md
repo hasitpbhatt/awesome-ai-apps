@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 168 AI apps across 11 categories**
+**Total: 167 AI apps across 11 categories**
 
 ## Contents
 
@@ -134,7 +134,6 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[AI Video Directory](https://aivideodirectory.com/free-ai-video-tools)**: Indexes AI video models and tools by task, with each free tier dated and traced to the maker's own page.
 - **[CapCut](https://www.capcut.com/)**: Popular AI video editor with auto-captions and effects.
 - **[D-ID](https://www.d-id.com/)**: Creates realistic AI presenters and avatar videos via API.
-- **[Dance AI Generator](https://danceaigenerator.com/)**: Turns one photo of a person or pet into a 6-second 9:16 dance video.
 - **[Descript](https://www.descript.com/)**: Edit video by editing the transcript, with AI audio cleanup.
 - **[FacelessShorts](https://facelessshorts.io/)**: Scripted faceless video series with voiceover, captions, and scheduled publishing to Shorts, TikTok, and Reels.
 - **[GetYouTubeTranscript](https://getyoutubetranscript.com)**: Gets the transcript of any YouTube video, with AI summaries, translation and chat.
@@ -153,7 +152,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Sora](https://sora.com/)**: OpenAI's text-to-video model for high-quality, realistic clips.
 - **[Synthesia](https://www.synthesia.io/)**: AI avatars that present videos from text in 120+ languages.
 - **[VEED](https://www.veed.io/)**: Browser-based AI video editor for captions and repurposing.
-- **[videos.social](https://videos.social/?utm_source=hasitpbhatt-awesome-ai-apps&utm_medium=directory&utm_campaign=listing-wave-d)**: Turns blogs, PDFs, and prompts into editable faceless videos.
+- **[videos.social](https://videos.social/)**: Turns blogs, PDFs, and prompts into editable faceless videos.
 - **[VideoTranslator AI](https://videotranslatorai.com/)**: Translates and dubs videos across 18 languages with BGM preservation, side-by-side subtitle timeline editing, 1080p MP4/SRT/VTT export, and a free 30-second preview.
 
 ## AI Audio & Voice
