@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 168 AI apps across 11 categories**
+**Total: 157 AI apps across 11 categories**
 
 ## Contents
 
@@ -42,7 +42,6 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Qwen Chat](https://chat.qwen.ai/)**: Alibaba's multilingual assistant powered by the Qwen model family.
 - **[Replika](https://replika.com/)**: AI companion designed for emotional support and conversation practice.
 - **[Sen](https://apps.apple.com/us/app/sen-ai-mental-wellness/id6818973571)**: iOS wellness companion that listens, tracks mood and guides breathing in English or Vietnamese, with a separate safety check that surfaces verified local helplines.
-- **[WSUP AI](https://wsupai.app/)**: Free AI character chat in the browser — talk to AI characters with no sign up. SFW only.
 
 ## AI Coding
 
@@ -108,12 +107,10 @@ A curated list of the best AI applications and tools, organized by category. Upd
 
 - **[Adobe Firefly](https://firefly.adobe.com/)**: Commercially-safe generative AI integrated across Adobe apps.
 - **[Adobe Photoshop](https://www.adobe.com/products/photoshop/)**: Industry-standard editor with Generative Fill and AI tools.
-- **[AIImageChanger.app](https://aiimagechanger.app/)**: Browser-based image editor that changes backgrounds, objects, clothing, colors, text, and styles from plain-language prompts while preserving details that should stay unchanged.
 - **[Canva](https://www.canva.com/)**: Design platform with Magic Eraser, Magic Edit, and AI templates.
 - **[ClipDrop](https://clipdrop.co/)**: AI visual suite for relighting, object removal, and background removal.
 - **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)**: Node-based interface for advanced Stable Diffusion workflows.
 - **[DALL·E](https://openai.com/dall-e-3/)**: OpenAI's text-to-image model for realistic images from descriptions.
-- **[Describe Picture – AI Image Describer](https://describepicture.org/image-describer/)**: Web tool that writes captions, alt text and detailed descriptions for uploaded images.
 - **[EmptyRoom AI](https://emptyroomai.com/)**: AI virtual staging for real estate listing photos at $4 per room with free restages.
 - **[FLUX](https://blackforestlabs.ai/)**: High-quality open text-to-image models from the original Stable Diffusion team.
 - **[Ideogram](https://ideogram.ai/)**: Text-to-image that excels at accurately rendering text within images.
@@ -123,37 +120,29 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Midjourney](https://www.midjourney.com/)**: Renowned for highly artistic, striking images from text prompts.
 - **[PhotoRoom](https://www.photoroom.com/)**: Removes backgrounds and generates product shots from your phone.
 - **[Pixlr](https://pixlr.com/)**: Online photo editor with AI cutout, generative fill, and background removal.
-- **[Rao Edits](https://raoedits.top/)**: Web platform for text-to-image generation and reference-image editing.
 - **[Recraft](https://www.recraft.ai/)**: Image generation with tools for vector art, icons, and 3D graphics.
-- **[Spaceora](https://spaceora.app/)**: AI interior, exterior, virtual staging, and garden redesigns from a photo of a room or backyard.
 - **[Stable Diffusion](https://stability.ai/)**: Open-source text-to-image model widely used and fine-tuned by the community.
 
 ## AI Video
 
-- **[AI Rap Video Generator](https://getairapvideo.net/)**: Turns one line of text into a free 15-second vertical AI rap lyric video.
-- **[AI Video Directory](https://aivideodirectory.com/free-ai-video-tools)**: Indexes AI video models and tools by task, with each free tier dated and traced to the maker's own page.
 - **[CapCut](https://www.capcut.com/)**: Popular AI video editor with auto-captions and effects.
 - **[D-ID](https://www.d-id.com/)**: Creates realistic AI presenters and avatar videos via API.
-- **[Dance AI Generator](https://danceaigenerator.com/)**: Turns one photo of a person or pet into a 6-second 9:16 dance video.
 - **[Descript](https://www.descript.com/)**: Edit video by editing the transcript, with AI audio cleanup.
-- **[FacelessShorts](https://facelessshorts.io/)**: Scripted faceless video series with voiceover, captions, and scheduled publishing to Shorts, TikTok, and Reels.
 - **[GetYouTubeTranscript](https://getyoutubetranscript.com)**: Gets the transcript of any YouTube video, with AI summaries, translation and chat.
 - **[Google Veo](https://deepmind.google/technologies/veo/)**: Google's cinematic video generation with native audio.
 - **[HeyGen](https://www.heygen.com/)**: AI avatar video generation with voice cloning and multi-language support.
 - **[Higgsfield](https://higgsfield.ai/)**: Creative workspace for dynamic AI images and videos.
 - **[iArt](https://www.iart.ai/)**: Creates motion graphics videos from text prompts, refined through chat edits and exported as MP4, for logo animation, kinetic typography, and explainers.
-- **[Ideoy](https://ideoy.ai)**: AI meme video remakes — one-click viral template remakes for short-form content.
 - **[Kling AI](https://kling.ai/)**: Text-to-video generator with strong motion and character consistency.
 - **[Luma Dream Machine](https://lumalabs.ai/dream-machine)**: Generates realistic videos fast from text and images.
 - **[OpusClip](https://www.opus.pro/)**: Extracts viral short clips from long-form videos.
 - **[Pika](https://pika.art/)**: Idea-to-video platform with viral effects and quick edits.
 - **[Runway](https://runwayml.com/)**: AI video generation and editing with inpainting and motion tracking.
-- **[Seedance AI Video Generator](https://www.seeddance.io/)**: Browser-based AI video generator that runs Seedance 2.5 and other video models, with a free first clip and no login.
 - **[shortshort](https://www.shortshort.io/)**: Turns one long talk, podcast, or course into vertical 9:16 shorts with word-by-word captions.
 - **[Sora](https://sora.com/)**: OpenAI's text-to-video model for high-quality, realistic clips.
 - **[Synthesia](https://www.synthesia.io/)**: AI avatars that present videos from text in 120+ languages.
 - **[VEED](https://www.veed.io/)**: Browser-based AI video editor for captions and repurposing.
-- **[videos.social](https://videos.social/?utm_source=hasitpbhatt-awesome-ai-apps&utm_medium=directory&utm_campaign=listing-wave-d)**: Turns blogs, PDFs, and prompts into editable faceless videos.
+- **[videos.social](https://videos.social/)**: Turns blogs, PDFs, and prompts into editable faceless videos.
 - **[VideoTranslator AI](https://videotranslatorai.com/)**: Translates and dubs videos across 18 languages with BGM preservation, side-by-side subtitle timeline editing, 1080p MP4/SRT/VTT export, and a free 30-second preview.
 
 ## AI Audio & Voice
