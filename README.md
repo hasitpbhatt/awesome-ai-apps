@@ -116,6 +116,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Describe Picture – AI Image Describer](https://describepicture.org/image-describer/)**: Web tool that writes captions, alt text and detailed descriptions for uploaded images.
 - **[EmptyRoom AI](https://emptyroomai.com/)**: AI virtual staging for real estate listing photos at $4 per room with free restages.
 - **[FLUX](https://blackforestlabs.ai/)**: High-quality open text-to-image models from the original Stable Diffusion team.
+- **[FreeAIGenerator.ai](https://freeaigenerator.ai/)**: Browser-based free AI image generator with no sign-up, one image per 30 days, and local MP4 trimming.
 - **[Ideogram](https://ideogram.ai/)**: Text-to-image that excels at accurately rendering text within images.
 - **[Krea](https://www.krea.ai/)**: Real-time image generation and editing with strong style control.
 - **[Leonardo AI](https://leonardo.ai/)**: Production-grade image generation with custom models.
