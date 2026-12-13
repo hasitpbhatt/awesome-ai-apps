@@ -200,6 +200,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[MimikFlow](https://mimikflow.com/)**: AI SDR that finds hot leads from buying signals, post engagers and profile visitors, works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings.
 - **[Minotauris](https://www.minotauris.app/)**: Desktop agent for macOS, Windows and Linux that works in your own apps, files and browser; extensions add tools, views and routines.
 - **[n8n](https://n8n.io/)**: Open-source workflow automation with AI integrations for 400+ apps.
+- **[Octuo](https://www.tutuo.ai/en/octuo/)**: Coordinator and unified entry point for heavy agent users — state the goal and it delegates each part to the agents you already use (Claude Code, Codex, MCP tools, browser and files), following up until done; especially good at long tasks, with Canvas views, an editable memory graph and an encrypted Secrets Vault. Native macOS app with an iPhone companion; plans from $20/month with 1,000 trial credits, no card required.
 - **[OpenClaw](https://openclaw.ai/)**: Open-source personal AI assistant for messaging apps with memory and skills.
 - **[Sprites](https://www.sprites.ai/)**: AI marketing agent that runs ads across Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple, plus SEO, with every change approved by you.
 - **[Zapier](https://zapier.com/)**: AI automation connecting 6,000+ apps and services.
