@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 159 AI apps across 11 categories**
+**Total: 160 AI apps across 11 categories**
 
 ## Contents
 
@@ -83,6 +83,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 ## AI Search Visibility
 
 - **[AISO Tools](https://aisotools.com/)**: Audits whether ChatGPT, Perplexity, and AI Overviews recommend your site for a query, and reports the gaps.
+- **[Fenn.sh](https://fenn.sh/)**: Asks ChatGPT, Claude, Gemini, Perplexity and Grok the questions your customers ask, then drafts site fixes and pages you approve.
 - **[Otterly.AI](https://otterly.ai/)**: Monitors brand mentions and links in AI search results and AI Overviews.
 - **[Peec AI](https://peec.ai/)**: Tracks how often a brand appears in AI assistant answers versus competitors.
 - **[Profound](https://www.tryprofound.com/)**: Enterprise analytics for brand visibility and citations across AI answer engines.
