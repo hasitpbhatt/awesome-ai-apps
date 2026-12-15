@@ -59,6 +59,14 @@ body:
       description: Briefly explain what makes this app genuinely stand out vs. existing entries. This keeps the list lean — only apps that truly impress get included.
     validations:
       required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Affiliation disclosure (required)
+      description: Any affiliation with this app — e.g. "I built this", "I work at X" — or "None" if you have no affiliation.
+      placeholder: e.g. I built this / I work at X / None
+    validations:
+      required: true
   - type: checkboxes
     id: checks
     attributes:

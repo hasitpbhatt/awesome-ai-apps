@@ -2,7 +2,7 @@
 
 import re
 import unittest
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
 
 from scripts.readme_stats import ROOT, categories_and_entries, readme_text
 
@@ -11,7 +11,7 @@ CONTRIBUTING = (ROOT / "CONTRIBUTING.md").read_text(encoding="utf-8")
 
 ENTRY_LINE = re.compile(r"^- \*\*\[([^\]]+)\]\(([^)]+)\)\*\*: (.+)$")
 SHORTENER_HOSTS = ("bit.ly", "tinyurl.com", "t.co", "rb.gy", "is.gd", "shorturl.at")
-TRACKING_PARAMS = ("utm_", "ref=", "referral", "affiliate")
+TRACKING_PARAM_NAMES = ("ref", "referral", "affiliate", "aff")
 
 
 class ReadmeTests(unittest.TestCase):
@@ -41,8 +41,14 @@ class ReadmeTests(unittest.TestCase):
         self.assertEqual(len(urls), len(set(urls)), "duplicate entry URLs in README")
 
     def test_entry_format_and_links(self):
+        categories, _ = categories_and_entries(README)
+        current_category = None
         for line in README.splitlines():
-            if not line.startswith("- **["):
+            heading = re.match(r"^## (.+)$", line)
+            if heading:
+                current_category = heading.group(1)
+                continue
+            if current_category not in categories or not line.startswith("- "):
                 continue
             with self.subTest(line=line[:60]):
                 match = ENTRY_LINE.match(line)
@@ -54,9 +60,13 @@ class ReadmeTests(unittest.TestCase):
                     any(host == suffix or host.endswith("." + suffix) for suffix in SHORTENER_HOSTS),
                     f"URL shortener not allowed: {url}",
                 )
+                param_names = {name.casefold() for name in parse_qs(urlparse(url).query)}
                 self.assertFalse(
-                    any(param in url.casefold() for param in TRACKING_PARAMS),
-                    f"tracking/affiliate parameters not allowed: {url}",
+                    any(
+                        name.startswith("utm_") or name in TRACKING_PARAM_NAMES
+                        for name in param_names
+                    ),
+                    f"tracking/affiliate query parameters not allowed: {url}",
                 )
                 self.assertTrue(description.strip().endswith("."), "description should end with a period")
                 self.assertLessEqual(
