@@ -185,6 +185,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Shortwave](https://www.shortwave.com/)**: AI email client that triages and drafts your inbox.
 - **[SummarizAI](https://summarizai.ink/)**: Chrome extension that adds summaries, chapters, chat, and study flashcards to YouTube videos.
 
+- **[Tucope](https://www.tucope.com/)**: Personal and shared money app where an AI chat logs expenses from one sentence, splits bills with friends and tracks who owes whom.
 ## AI Automation & Agents
 
 - **[Activepieces](https://www.activepieces.com/)**: Open-source AI workflow builder across 1000+ apps.
