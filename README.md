@@ -91,6 +91,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 
 - **[Anyword](https://anyword.com/)**: Copywriting platform that scores and predicts marketing copy performance.
 - **[Copy.ai](https://www.copy.ai/)**: Generates marketing copy, ad text, and automated content workflows.
+- **[Craftify](https://craftify.korchasa.dev/)**: iOS Share-sheet actions that translate, correct or summarize text with your own LLM API key.
 - **[DeepL Write](https://www.deepl.com/write)**: Improves phrasing, tone, and clarity of written communication.
 - **[Grammarly](https://www.grammarly.com/)**: Writing assistant for grammar, tone, clarity, and style.
 - **[ImagineYourBook](https://www.imagineyourbook.com/)**: Plans and drafts full manuscripts chapter by chapter, with series story bibles and Word/EPUB/Markdown export.
