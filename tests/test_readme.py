@@ -60,7 +60,10 @@ class ReadmeTests(unittest.TestCase):
                     any(host == suffix or host.endswith("." + suffix) for suffix in SHORTENER_HOSTS),
                     f"URL shortener not allowed: {url}",
                 )
-                param_names = {name.casefold() for name in parse_qs(urlparse(url).query)}
+                param_names = {
+                    name.casefold()
+                    for name in parse_qs(urlparse(url).query, keep_blank_values=True)
+                }
                 self.assertFalse(
                     any(
                         name.startswith("utm_") or name in TRACKING_PARAM_NAMES
