@@ -201,6 +201,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Minotauris](https://www.minotauris.app/)**: Desktop agent for macOS, Windows and Linux that works in your own apps, files and browser; extensions add tools, views and routines.
 - **[n8n](https://n8n.io/)**: Open-source workflow automation with AI integrations for 400+ apps.
 - **[OpenClaw](https://openclaw.ai/)**: Open-source personal AI assistant for messaging apps with memory and skills.
+- **[Pickle](https://pickle.com/)**: Personal AI agent for iOS, Android, macOS and Windows that makes phone calls and handles tasks like restaurant and clinic bookings in Korean, English and Japanese.
 - **[Sprites](https://www.sprites.ai/)**: AI marketing agent that runs ads across Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple, plus SEO, with every change approved by you.
 - **[Zapier](https://zapier.com/)**: AI automation connecting 6,000+ apps and services.
 
