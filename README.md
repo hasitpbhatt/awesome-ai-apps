@@ -122,6 +122,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Pixlr](https://pixlr.com/)**: Online photo editor with AI cutout, generative fill, and background removal.
 - **[Recraft](https://www.recraft.ai/)**: Image generation with tools for vector art, icons, and 3D graphics.
 - **[Stable Diffusion](https://stability.ai/)**: Open-source text-to-image model widely used and fine-tuned by the community.
+- **[Zenvasko Image Studio](https://draw.zenvasko.ai/en)**: Free browser-based AI image editor, transparent PNG cutout, batch variations, and 5-image composer with no sign-up required; paired with a local [bulk product photo resizer](https://zenvasko.ai/tools/product-photos/).
 
 ## AI Video
 
