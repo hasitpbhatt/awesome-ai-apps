@@ -41,7 +41,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Quock](https://github.com/matteocelani/quock)**: Open-source iOS client for Ollama Cloud, with sign-in via an ollama.com account and on-device chat history.
 - **[Qwen Chat](https://chat.qwen.ai/)**: Alibaba's multilingual assistant powered by the Qwen model family.
 - **[Replika](https://replika.com/)**: AI companion designed for emotional support and conversation practice.
-- **[Sen](https://apps.apple.com/us/app/sen-ai-mental-wellness/id6818973571)**: iOS wellness companion that listens, tracks mood and guides breathing in English or Vietnamese, with a separate safety check that surfaces verified local helplines.
+- **[Sen](https://apps.apple.com/us/app/sen-ai-mental-wellness/id6818973571)**: iOS wellness companion: listening, mood tracking and guided breathing in English or Vietnamese, with safety checks and verified local helplines.
 
 ## AI Coding
 
@@ -166,7 +166,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 ## AI Productivity & Knowledge
 
 - **[Beautiful.ai](https://www.beautiful.ai/)**: AI presentation design that auto-formats slides as you build.
-- **[DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)**: Free, source-available (PolyForm Shield) native design app, built in Rust, that opens and saves .fig files, runs your own coding agent on the open file, and ships an MCP server.
+- **[DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)**: Free, source-available (PolyForm Shield) Rust design app. Opens and saves .fig files, runs your coding agent on the file, and ships an MCP server.
 - **[Fathom](https://fathom.video/)**: Free AI notetaker that joins Zoom/Meet/Teams and summarizes.
 - **[Fireflies.ai](https://fireflies.ai/)**: AI notetaker across video-conferencing platforms.
 - **[Frank AI Researcher](https://www.hifrank.ai/)**: Voice-first tool that runs AI-moderated voice interviews with a team's own customers, in 50+ languages.
@@ -198,7 +198,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[JuzPost](https://www.juzpost.com/)**: Social media scheduler that drafts and schedules posts from inside ChatGPT and Claude through its plugin and MCP server.
 - **[LangGraph](https://www.langchain.com/langgraph)**: LangChain's framework for production-grade agent workflows.
 - **[Make](https://www.make.com/)**: Visual automation for connecting apps and services.
-- **[MimikFlow](https://mimikflow.com/)**: AI SDR that finds hot leads from buying signals, post engagers and profile visitors, works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings.
+- **[MimikFlow](https://mimikflow.com/)**: AI SDR that finds hot leads from buying signals and social engagers, reaches out over LinkedIn, email and WhatsApp, and books meetings.
 - **[Minotauris](https://www.minotauris.app/)**: Desktop agent for macOS, Windows and Linux that works in your own apps, files and browser; extensions add tools, views and routines.
 - **[n8n](https://n8n.io/)**: Open-source workflow automation with AI integrations for 400+ apps.
 - **[OpenClaw](https://openclaw.ai/)**: Open-source personal AI assistant for messaging apps with memory and skills.
@@ -226,4 +226,4 @@ Find a great AI app missing from this list? See [CONTRIBUTING.md](CONTRIBUTING.m
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) — this covers the list itself (its selection and descriptions). Linked products, trademarks, and their content remain the property of their respective owners.

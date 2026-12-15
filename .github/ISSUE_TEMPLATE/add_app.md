@@ -8,7 +8,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for contributing. Check the README first — the app must not already be listed, and every entry must be a verified, one-line description placed alphabetically in one of the 10 categories.
+        Thanks for contributing. Check the README first — the app must not already be listed, and every entry must be a verified, one-line description placed alphabetically in one of the 11 categories. Please star the repository before submitting (required before merge, per CONTRIBUTING.md), and disclose any affiliation with the app.
   - type: input
     id: app-name
     attributes:
@@ -42,6 +42,7 @@ body:
         - AI Chatbots
         - AI Coding
         - AI Search & Research
+        - AI Search Visibility
         - AI Writing
         - AI Image
         - AI Video
@@ -68,4 +69,8 @@ body:
         - label: The link is verified and points to the official product
           required: true
         - label: The description is a single factual sentence (no hype or marketing copy)
+          required: true
+        - label: I have starred this repository (required before merge, per CONTRIBUTING.md)
+          required: true
+        - label: Any affiliation with this app is disclosed above (or "none")
           required: true

@@ -60,6 +60,16 @@ Rules:
 - [ ] Confirm the description is accurate, one line, and matches the existing tone.
 - [ ] Confirm alphabetical placement and correct category.
 - [ ] No spam, self-promo, or affiliate links.
+- [ ] Disclosed any affiliation with the app in the PR/issue template.
+
+## Run checks locally
+
+```bash
+python -m unittest discover -s tests
+python -m scripts.sync_counts   # optional locally; the bot syncs counts after merge
+```
+
+The README content checks (alphabetical order, categories, duplicates, link format) are blocking; the generated-files check (counts and SVG assets) is informational.
 
 ## Workflow
 
@@ -82,4 +92,4 @@ Rules:
 
 ## Questions
 
-Open an issue or start a discussion. Thanks for contributing to a leaner, better AI list.
+Open an issue. Thanks for contributing to a leaner, better AI list.
