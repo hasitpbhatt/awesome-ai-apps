@@ -136,6 +136,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[iArt](https://www.iart.ai/)**: Creates motion graphics videos from text prompts, refined through chat edits and exported as MP4, for logo animation, kinetic typography, and explainers.
 - **[Kling AI](https://kling.ai/)**: Text-to-video generator with strong motion and character consistency.
 - **[Luma Dream Machine](https://lumalabs.ai/dream-machine)**: Generates realistic videos fast from text and images.
+- **[Marly Studio](https://marly.studio/)**: Turns Twitch, Kick, and TikTok stream VODs into captioned vertical Shorts with AI highlight detection.
 - **[OpusClip](https://www.opus.pro/)**: Extracts viral short clips from long-form videos.
 - **[Pika](https://pika.art/)**: Idea-to-video platform with viral effects and quick edits.
 - **[Runway](https://runwayml.com/)**: AI video generation and editing with inpainting and motion tracking.
