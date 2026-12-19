@@ -201,6 +201,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Make](https://www.make.com/)**: Visual automation for connecting apps and services.
 - **[MimikFlow](https://mimikflow.com/)**: AI SDR that finds hot leads from buying signals and social engagers, reaches out over LinkedIn, email and WhatsApp, and books meetings.
 - **[Minotauris](https://www.minotauris.app/)**: Desktop agent for macOS, Windows and Linux that works in your own apps, files and browser; extensions add tools, views and routines.
+- **[Momentum AI](https://agents.needmomentum.com/ai-managed-agents/)**: Managed AI agents for businesses, IT teams, and MSPs covering phones, inbox, reports, site watch, and lab-tested AI DBA health checks with human approval gates.
 - **[n8n](https://n8n.io/)**: Open-source workflow automation with AI integrations for 400+ apps.
 - **[OpenClaw](https://openclaw.ai/)**: Open-source personal AI assistant for messaging apps with memory and skills.
 - **[Pickle](https://pickle.com/)**: Personal AI agent for iOS, Android, macOS and Windows that makes phone calls and handles tasks like restaurant and clinic bookings in Korean, English and Japanese.
