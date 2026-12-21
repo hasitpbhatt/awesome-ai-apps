@@ -172,7 +172,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Fireflies.ai](https://fireflies.ai/)**: AI notetaker across video-conferencing platforms.
 - **[Frank AI Researcher](https://www.hifrank.ai/)**: Voice-first tool that runs AI-moderated voice interviews with a team's own customers, in 50+ languages.
 - **[Gamma](https://gamma.app/)**: Turns prompts into polished presentations, documents, and webpages.
-- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)**: Multilingual clinical knowledge directory, five installable SKILL.md agent skills, and zero-auth Remote MCP server covering 41 evidence-based health calculators.
+- **[Health Vietnam](https://healthvietnam.com/)**: Evidence-based multilingual health directory with 60 free clinical calculators, 52 health quizzes, and a public health MCP server.
 - **[Heptabase](https://heptabase.com/)**: Visual knowledge management with AI-assisted linking.
 - **[JobEmerge](https://www.jobemerge.work)**: AI career copilot for job-fit analysis, 19-language resume translation, Markdown resume editing, and application tracking.
 - **[Kite](https://kite.new/)**: Design tool where AI agents (Claude, ChatGPT, Cursor, Codex) connect through a hosted MCP server and draw editable UI layers on the canvas your team edits.
