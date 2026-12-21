@@ -170,6 +170,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 
 - **[Beautiful.ai](https://www.beautiful.ai/)**: AI presentation design that auto-formats slides as you build.
 - **[DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)**: Free, source-available (PolyForm Shield) Rust design app. Opens and saves .fig files, runs your coding agent on the file, and ships an MCP server.
+- **[Dutify Hub](https://hub.dutify.ai/)**: AI notetaker that records meetings from a desktop or phone app, with an optional on-device mode.
 - **[Fathom](https://fathom.video/)**: Free AI notetaker that joins Zoom/Meet/Teams and summarizes.
 - **[Fireflies.ai](https://fireflies.ai/)**: AI notetaker across video-conferencing platforms.
 - **[Frank AI Researcher](https://www.hifrank.ai/)**: Voice-first tool that runs AI-moderated voice interviews with a team's own customers, in 50+ languages.
