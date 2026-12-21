@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 164 AI apps across 11 categories**
+**Total: 165 AI apps across 11 categories**
 
 ## Contents
 
@@ -194,6 +194,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Activepieces](https://www.activepieces.com/)**: Open-source AI workflow builder across 1000+ apps.
 - **[Agent QA](https://github.com/vostride/agent-qa)**: AI QA agent for natural-language web and mobile tests with persistent test memory.
 - **[Browser Use](https://browser-use.com/)**: Open-source AI agents that control real browsers.
+- **[BulkPublish](https://www.bulkpublish.com/)**: Social media tool that drafts, schedules and publishes posts across 15 social networks, with a hosted MCP server for AI assistants.
 - **[Dify](https://dify.ai/)**: Open-source LLM app platform with visual workflows and RAG.
 - **[FirstSales](https://firstsales.io/)**: AI SDR that finds B2B leads, verifies their email addresses, drafts a personal email per prospect, and sends from warmed mailboxes.
 - **[Flatzer](https://flatzer.com/en)**: AI agent for small businesses that answers customers on the website, WhatsApp and Telegram, books appointments and hands the conversation to a person when needed.
