@@ -114,6 +114,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[FLUX](https://blackforestlabs.ai/)**: High-quality open text-to-image models from the original Stable Diffusion team.
 - **[Ideogram](https://ideogram.ai/)**: Text-to-image that excels at accurately rendering text within images.
 - **[Krea](https://www.krea.ai/)**: Real-time image generation and editing with strong style control.
+- **[Klarviz](https://klarviz.app/)**: AI before/after visualization for trade professionals including garden designers, kitchen planners, and renovation specialists.
 - **[Leonardo AI](https://leonardo.ai/)**: Production-grade image generation with custom models.
 - **[Magnific](https://www.magnific.ai/)**: AI upscaler and enhancer that adds creative high-res detail.
 - **[Midjourney](https://www.midjourney.com/)**: Renowned for highly artistic, striking images from text prompts.
