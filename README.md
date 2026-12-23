@@ -208,6 +208,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[n8n](https://n8n.io/)**: Open-source workflow automation with AI integrations for 400+ apps.
 - **[OpenClaw](https://openclaw.ai/)**: Open-source personal AI assistant for messaging apps with memory and skills.
 - **[Pickle](https://pickle.com/)**: Personal AI agent for iOS, Android, macOS and Windows that makes phone calls and handles tasks like restaurant and clinic bookings in Korean, English and Japanese.
+- **[Spreadcast](https://spreadcast.app/)**: Social media scheduler that designs branded posts and publishes them to 11 networks, on the web or from Claude and ChatGPT over MCP.
 - **[Sprites](https://www.sprites.ai/)**: AI marketing agent that runs ads across Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple, plus SEO, with every change approved by you.
 - **[Zapier](https://zapier.com/)**: AI automation connecting 6,000+ apps and services.
 
