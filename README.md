@@ -168,6 +168,8 @@ A curated list of the best AI applications and tools, organized by category. Upd
 
 - **[Beautiful.ai](https://www.beautiful.ai/)**: AI presentation design that auto-formats slides as you build.
 - **[ConvoExport](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle)**: Microsoft Edge extension that exports a single ChatGPT or Claude conversation to Markdown, DOCX, or PDF locally, with no account or upload.
+- **[Cue by Sophon](https://heycue.io/)**: Desktop voice workspace for macOS (Apple Silicon notarized) and Windows 11 with push-to-talk dictation, voice coding, consent-first bot-free meeting notes, and on-device Gemma 4 text polishing.
+- **[Cue Office](https://cueoffice.ai/)**: Unified desktop Office and PDF suite for Windows 11 and macOS with free DOCX/XLSX/PPTX/PDF viewing and optional Premium editing, export, AI sidebar, and advanced PDF tools.
 - **[DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)**: Free, source-available (PolyForm Shield) Rust design app that opens and saves .fig files, runs your coding agent on the file, and ships an MCP server.
 - **[Dutify Hub](https://hub.dutify.ai/)**: AI notetaker that records meetings from a desktop or phone app, with an optional on-device mode.
 - **[Fathom](https://fathom.video/)**: Free AI notetaker that joins Zoom/Meet/Teams and summarizes.
@@ -184,6 +186,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Obsidian](https://obsidian.md/)**: Local-first knowledge base of linked notes with AI plugins.
 - **[Otter.ai](https://otter.ai/)**: Records, transcribes, and summarizes meetings with action items.
 - **[Pagora](https://trypagora.com/)**: Converts PDFs, Word docs, spreadsheets, notes, and rough PPTX decks into structured slide decks for live browser presenting or editable PowerPoint export.
+- **[PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai)**: Turns PDFs and study documents into AI podcasts, structured study notes, and visual digests on Android (1M+ Google Play installs) and iOS.
 - **[QuestionPunk](https://www.questionpunk.com/)**: Surveys and AI-moderated voice and chat interviews that ask follow-up questions.
 - **[Reclaim.ai](https://reclaim.ai/)**: AI scheduling that optimizes your calendar around tasks.
 - **[SaneBox](https://www.sanebox.com/)**: AI email filtering that prioritizes your inbox automatically.
