@@ -113,6 +113,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[EmptyRoom AI](https://emptyroomai.com/)**: AI virtual staging for real estate listing photos at $4 per room with free restages.
 - **[FLUX](https://blackforestlabs.ai/)**: High-quality open text-to-image models from the original Stable Diffusion team.
 - **[Ideogram](https://ideogram.ai/)**: Text-to-image that excels at accurately rendering text within images.
+- **[ImgRedo](https://imgredo.com/image-to-image-editor)**: Browser-based AI image-to-image photo restyler with painted-mask editing plus free local JPG/PNG/WEBP conversion, resizing, compression, and EXIF/C2PA inspection — no sign-up or subscription.
 - **[Krea](https://www.krea.ai/)**: Real-time image generation and editing with strong style control.
 - **[Leonardo AI](https://leonardo.ai/)**: Production-grade image generation with custom models.
 - **[Magnific](https://www.magnific.ai/)**: AI upscaler and enhancer that adds creative high-res detail.
