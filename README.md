@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 166 AI apps across 11 categories**
+**Total: 167 AI apps across 11 categories**
 
 ## Contents
 
@@ -136,6 +136,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Kling AI](https://kling.ai/)**: Text-to-video generator with strong motion and character consistency.
 - **[Luma Dream Machine](https://lumalabs.ai/app)**: Generates realistic videos fast from text and images.
 - **[Marly Studio](https://marly.studio/)**: Turns Twitch, Kick, and TikTok stream VODs into captioned vertical Shorts with AI highlight detection.
+- **[MartLLM](https://martllm.com/)**: One API key and MCP server for AI video, images, music, speech and text from models like Veo, Kling and Seedance, with a price quote before each request.
 - **[OpusClip](https://www.opus.pro/)**: Extracts viral short clips from long-form videos.
 - **[Pika](https://pika.art/)**: Idea-to-video platform with viral effects and quick edits.
 - **[Plancia](https://plancia.io/)**: Turns a written request into a narrated social video with captions, and dubs videos into 6 languages with optional lip sync, pay per use.
