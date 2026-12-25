@@ -167,6 +167,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 
 ## AI Productivity & Knowledge
 
+- **[AiBOX](https://aibox.im/)**: Portable single-file installer that downloads, verifies, and configures 48 desktop AI apps on Windows and macOS.
 - **[Beautiful.ai](https://www.beautiful.ai/)**: AI presentation design that auto-formats slides as you build.
 - **[ConvoExport](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle)**: Microsoft Edge extension that exports a single ChatGPT or Claude conversation to Markdown, DOCX, or PDF locally, with no account or upload.
 - **[DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)**: Free, source-available (PolyForm Shield) Rust design app that opens and saves .fig files, runs your coding agent on the file, and ships an MCP server.
