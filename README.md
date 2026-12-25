@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 168 AI apps across 11 categories**
+**Total: 169 AI apps across 11 categories**
 
 ## Contents
 
@@ -212,6 +212,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Pickle](https://pickle.com/)**: Personal AI agent for iOS, Android, macOS and Windows that makes phone calls and handles tasks like restaurant and clinic bookings in Korean, English and Japanese.
 - **[Spreadcast](https://spreadcast.app/)**: Social media scheduler that designs branded posts and publishes them to 11 networks, on the web or from Claude and ChatGPT over MCP.
 - **[Sprites](https://www.sprites.ai/)**: AI marketing agent that runs ads across Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple, plus SEO, with every change approved by you.
+- **[WAR ROOM](https://getwarroom.vercel.app/)**: Multi-agent operating system where an AI VP coordinates nine AI departments for one CEO, with a shared Work Log and an approval queue for high-risk actions.
 - **[Zapier](https://zapier.com/)**: AI automation connecting 6,000+ apps and services.
 
 ## Local & Open Source
