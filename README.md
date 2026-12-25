@@ -65,6 +65,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Replit Agent](https://replit.com/ai)**: Browser-based AI platform that builds and deploys apps from prompts.
 - **[Sandscale](https://sandscale.dev/)**: Hosted Firecracker microVM sandboxes where AI coding agents run code, reachable over a remote MCP server with per-tool policies and an audit log.
 - **[v0](https://v0.app/)**: Generative UI tool that turns prompts into production-ready React/Next.js code.
+- **[WeFork AI](https://wefork.ai/)**: Free conversational AI browser game studio to create, play, and one-click remix 2D/3D HTML5 & WebGL games.
 - **[YYLO](https://github.com/yylo-dev/yylo)**: Open-source command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries.
 
 ## AI Search & Research
