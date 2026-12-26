@@ -174,7 +174,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 
 ## AI Productivity & Knowledge
 
-- **[1sec.tools](https://1sec.tools/)**: Free browser-based toolkit of 10 developer tools (no signup, no uploads), including an AI token and API cost calculator that compares 21 LLM models, with 11 practical guides in English, Korean and Japanese.
+- **[1sec.tools](https://1sec.tools/)**: Free browser-based developer toolkit whose AI token and API cost calculator compares 21 LLM models, with guides in English, Korean and Japanese.
 - **[AiBOX](https://aibox.im/)**: Portable single-file installer that downloads, verifies, and configures 48 desktop AI apps on Windows and macOS.
 - **[Beautiful.ai](https://www.beautiful.ai/)**: AI presentation design that auto-formats slides as you build.
 - **[ConvoExport](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle)**: Microsoft Edge extension that exports a single ChatGPT or Claude conversation to Markdown, DOCX, or PDF locally, with no account or upload.
