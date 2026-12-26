@@ -127,6 +127,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[CapCut](https://www.capcut.com/)**: Popular AI video editor with auto-captions and effects.
 - **[D-ID](https://www.d-id.com/)**: Creates realistic AI presenters and avatar videos via API.
 - **[Descript](https://www.descript.com/)**: Edit video by editing the transcript, with AI audio cleanup.
+- **[Everpop](https://everpop.app/)**: Flat per-video AI video clipping for podcasts and long videos into captioned Shorts and Reels, with Premiere/Resolve/FCP exports and a remote MCP server.
 - **[Everygen](https://everygen.ai/)**: Makes AI videos and images with models like Seedance, Kling and Wan, on the web or from Claude and ChatGPT over MCP.
 - **[GetYouTubeTranscript](https://getyoutubetranscript.com/)**: Gets the transcript of any YouTube video, with AI summaries, translation and chat.
 - **[Google Veo](https://deepmind.google/models/veo/)**: Google's cinematic video generation with native audio.
