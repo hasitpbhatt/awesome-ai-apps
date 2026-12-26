@@ -181,6 +181,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Kite](https://kite.new/)**: Design tool where AI agents (Claude, ChatGPT, Cursor, Codex) connect through a hosted MCP server and draw editable UI layers on the canvas your team edits.
 - **[Krisp](https://krisp.ai/)**: AI noise cancellation and voice clarity for calls.
 - **[Mem](https://mem.ai/)**: Notes workspace that auto-organizes and surfaces related information.
+- **[NeuLume OCR](https://ocr.neulume.ai/en/)**: Vision-model OCR that exports video hard subtitles as SRT/WebVTT and batch-OCRs up to 1,000 images into JSONL/XLSX.
 - **[NotebookLM](https://notebook.google.com/)**: Google's research assistant that answers questions from your sources.
 - **[Notion AI](https://www.notion.com/product/ai)**: AI-powered workspace for notes, docs, wikis, and databases.
 - **[Obsidian](https://obsidian.md/)**: Local-first knowledge base of linked notes with AI plugins.
