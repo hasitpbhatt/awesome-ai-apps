@@ -125,6 +125,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 ## AI Video
 
 - **[CapCut](https://www.capcut.com/)**: Popular AI video editor with auto-captions and effects.
+- **[ClipReap](https://freeaiclipper.com/)**: Browser-based AI video clipper that turns long YouTube, Twitch, and uploaded videos into captioned 9:16 vertical clips with 7 full-frame layouts; 1 free video/day up to 15 min without sign-up (where available).
 - **[D-ID](https://www.d-id.com/)**: Creates realistic AI presenters and avatar videos via API.
 - **[Descript](https://www.descript.com/)**: Edit video by editing the transcript, with AI audio cleanup.
 - **[Everygen](https://everygen.ai/)**: Makes AI videos and images with models like Seedance, Kling and Wan, on the web or from Claude and ChatGPT over MCP.
