@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 162 AI apps across 11 categories**
+**Total: 171 AI apps across 11 categories**
 
 ## Contents
 
@@ -33,14 +33,16 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[DeepSeek](https://chat.deepseek.com/)**: Open-weight chatbot with strong reasoning and coding abilities.
 - **[Gemini](https://gemini.google.com/)**: Google's multimodal assistant integrated across Workspace apps.
 - **[Grok](https://grok.com/)**: xAI's conversational AI with real-time access to X data and a witty style.
-- **[Kimi](https://kimi.moonshot.cn/)**: Moonshot AI's chatbot with an ultra-long context window for document analysis.
+- **[Kimi](https://www.kimi.com/)**: Moonshot AI's chatbot with an ultra-long context window for document analysis.
 - **[Le Chat](https://chat.mistral.ai/)**: Mistral's chatbot for general assistance and coding.
+- **[Lyncis](https://lyncis.app/)**: A Chinese take on MBTI that finds your I Ching hexagram from your birthday, with an AI guide to talk it through.
 - **[Meta AI](https://www.meta.ai/)**: Meta's assistant built into Facebook, Instagram, and WhatsApp.
 - **[Okroh](https://okroh.com/)**: Private AI chat app for Mac and Windows that keeps chats and memory encrypted on your computer and works with Claude, GPT and other models.
 - **[Poe](https://poe.com/)**: Quora's aggregator for accessing and comparing multiple AI models in one place.
 - **[Quock](https://github.com/matteocelani/quock)**: Open-source iOS client for Ollama Cloud, with sign-in via an ollama.com account and on-device chat history.
 - **[Qwen Chat](https://chat.qwen.ai/)**: Alibaba's multilingual assistant powered by the Qwen model family.
 - **[Replika](https://replika.com/)**: AI companion designed for emotional support and conversation practice.
+- **[Reveries](https://github.com/Eldridge-Frost/reveries)**: Free, local-first Android AI companion that remembers past chats on your device with automatic summarization, no account and no subscription. CC BY-NC-ND source-available.
 - **[Sen](https://apps.apple.com/us/app/sen-ai-mental-wellness/id6818973571)**: iOS wellness companion: listening, mood tracking and guided breathing in English or Vietnamese, with safety checks and verified local helplines.
 
 ## AI Coding
@@ -49,24 +51,21 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Antigravity](https://antigravity.google/)**: Google's AI-powered IDE where agents plan, write, run, and test code.
 - **[Bolt.new](https://bolt.new/)**: In-browser AI app builder that generates, runs, and deploys full-stack apps.
 - **[Buddy Sandboxes](https://buddy.works/sandboxes)**: Isolated Ubuntu machines in the Buddy.Works cloud where coding agents install, build and run code, with a persistent disk, public endpoints and Claude Code preinstalled.
-- **[Claude Code](https://docs.anthropic.com/en/docs/claude-code)**: Anthropic's terminal-first agentic coding tool for whole repositories.
+- **[Claude Code](https://code.claude.com/docs/en/overview)**: Anthropic's terminal-first agentic coding tool for whole repositories.
 - **[Cline](https://cline.bot/)**: Open-source AI coding agent for VS Code with human-approved edits and MCP support.
 - **[CodeRabbit](https://coderabbit.ai/)**: AI code review that summarizes PRs and suggests improvements.
 - **[Continue](https://www.continue.dev/)**: Open-source assistant for autocomplete, chat, and model choice in your editor.
 - **[Cursor](https://cursor.com/)**: AI-first code editor built for multi-file agentic editing.
 - **[Devin](https://devin.ai/)**: Autonomous AI software engineer that completes tasks from issue to PR.
 - **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**: Google's open-source terminal agent with a 1M-token context window.
-- **[Gemini Code Assist](https://codeassist.google/)**: Google's AI coding assistant with IDE completions, chat, and a CLI.
 - **[GitHub Copilot](https://github.com/features/copilot)**: Real-time code suggestions across editors and IDEs.
-- **[Kilo Code](https://kilocode.ai/)**: Open-source editor agent spanning VS Code, JetBrains, and CLI with 500+ models.
+- **[Kilo Code](https://kilo.ai/)**: Open-source editor agent spanning VS Code, JetBrains, and CLI with 500+ models.
 - **[Lovable](https://lovable.dev/)**: AI app builder that turns natural-language descriptions into full-stack web apps.
 - **[OpenAI Codex](https://openai.com/codex/)**: OpenAI's coding agent that reads repos, edits code, and opens PRs.
 - **[Qodo](https://www.qodo.ai/)**: AI platform for test generation, code review, and PR quality.
 - **[Replit Agent](https://replit.com/ai)**: Browser-based AI platform that builds and deploys apps from prompts.
-- **[Roo Code](https://roocode.com/)**: Open-source VS Code agent with role-based modes (Code, Architect, Debug).
 - **[Sandscale](https://sandscale.dev/)**: Hosted Firecracker microVM sandboxes where AI coding agents run code, reachable over a remote MCP server with per-tool policies and an audit log.
-- **[v0](https://v0.dev/)**: Generative UI tool that turns prompts into production-ready React/Next.js code.
-- **[Windsurf](https://windsurf.com/)**: Agentic IDE with Cascade for planning and executing multi-step changes.
+- **[v0](https://v0.app/)**: Generative UI tool that turns prompts into production-ready React/Next.js code.
 - **[YYLO](https://github.com/yylo-dev/yylo)**: Open-source command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries.
 
 ## AI Search & Research
@@ -99,7 +98,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Jenni AI](https://jenni.ai/)**: Research and writing assistant tailored for academic papers.
 - **[QuillBot](https://quillbot.com/)**: Paraphrasing, summarizing, and grammar tool for students and writers.
 - **[Sudowrite](https://www.sudowrite.com/)**: Creative writing assistant built for fiction writers.
-- **[Unive AI](https://unive.ai)**: AI admissions tutor for US college applicants that reviews the whole application, grades essays, estimates admission chances and finds scholarships.
+- **[Unive AI](https://unive.ai/)**: AI admissions tutor for US college applicants that reviews the whole application, grades essays, estimates admission chances and finds scholarships.
 - **[Wordtune](https://www.wordtune.com/)**: AI tool that rewrites and refines sentences for clarity and tone.
 - **[Writer](https://writer.com/)**: AI writing platform for business teams with style guides.
 - **[Writesonic](https://writesonic.com/)**: AI writing for articles, ads, landing pages, and chat.
@@ -127,19 +126,23 @@ A curated list of the best AI applications and tools, organized by category. Upd
 ## AI Video
 
 - **[CapCut](https://www.capcut.com/)**: Popular AI video editor with auto-captions and effects.
+- **[ClipReap](https://freeaiclipper.com/)**: Browser-based AI video clipper that turns long YouTube, Twitch, and uploaded videos into captioned 9:16 vertical clips with 7 full-frame layouts; 1 free video/day up to 15 min without sign-up (where available).
 - **[D-ID](https://www.d-id.com/)**: Creates realistic AI presenters and avatar videos via API.
 - **[Descript](https://www.descript.com/)**: Edit video by editing the transcript, with AI audio cleanup.
-- **[GetYouTubeTranscript](https://getyoutubetranscript.com)**: Gets the transcript of any YouTube video, with AI summaries, translation and chat.
-- **[Google Veo](https://deepmind.google/technologies/veo/)**: Google's cinematic video generation with native audio.
+- **[Everygen](https://everygen.ai/)**: Makes AI videos and images with models like Seedance, Kling and Wan, on the web or from Claude and ChatGPT over MCP.
+- **[GetYouTubeTranscript](https://getyoutubetranscript.com/)**: Gets the transcript of any YouTube video, with AI summaries, translation and chat.
+- **[Google Veo](https://deepmind.google/models/veo/)**: Google's cinematic video generation with native audio.
 - **[HeyGen](https://www.heygen.com/)**: AI avatar video generation with voice cloning and multi-language support.
 - **[Higgsfield](https://higgsfield.ai/)**: Creative workspace for dynamic AI images and videos.
 - **[iArt](https://www.iart.ai/)**: Creates motion graphics videos from text prompts, refined through chat edits and exported as MP4, for logo animation, kinetic typography, and explainers.
 - **[Kling AI](https://kling.ai/)**: Text-to-video generator with strong motion and character consistency.
-- **[Luma Dream Machine](https://lumalabs.ai/dream-machine)**: Generates realistic videos fast from text and images.
+- **[Luma Dream Machine](https://lumalabs.ai/app)**: Generates realistic videos fast from text and images.
 - **[Marly Studio](https://marly.studio/)**: Turns Twitch, Kick, and TikTok stream VODs into captioned vertical Shorts with AI highlight detection.
+- **[MartLLM](https://martllm.com/)**: One API key and MCP server for AI video, images, music, speech and text from models like Veo, Kling and Seedance, with a price quote before each request.
 - **[OpusClip](https://www.opus.pro/)**: Extracts viral short clips from long-form videos.
 - **[Pika](https://pika.art/)**: Idea-to-video platform with viral effects and quick edits.
-- **[Runway](https://runwayml.com/)**: AI video generation and editing with inpainting and motion tracking.
+- **[Plancia](https://plancia.io/)**: Turns a written request into a narrated social video with captions, and dubs videos into 6 languages with optional lip sync, pay per use.
+- **[Runway](https://runway.com/)**: AI video generation and editing with inpainting and motion tracking.
 - **[shortshort](https://www.shortshort.io/)**: Turns one long talk, podcast, or course into vertical 9:16 shorts with word-by-word captions.
 - **[Sora](https://sora.com/)**: OpenAI's text-to-video model for high-quality, realistic clips.
 - **[Synthesia](https://www.synthesia.io/)**: AI avatars that present videos from text in 120+ languages.
@@ -149,14 +152,14 @@ A curated list of the best AI applications and tools, organized by category. Upd
 
 ## AI Audio & Voice
 
+- **[60db](https://60db.ai/)**: Voice AI API with streaming text to speech in 30 languages, real-time speech to text and voice cloning for voice agents.
 - **[Adobe Podcast](https://podcast.adobe.com/)**: AI tools like Enhance Speech that make recordings sound professional.
 - **[AssemblyAI](https://www.assemblyai.com/)**: Developer API for speech-to-text and speech understanding.
 - **[Deepgram](https://deepgram.com/)**: Speech recognition and voice AI for transcription and voice agents.
 - **[ElevenLabs](https://elevenlabs.io/)**: Leading ultra-realistic AI voice generation and voice cloning.
-- **[Hume AI](https://hume.ai/)**: Emotion-aware voice AI for expressive, natural conversations.
+- **[Hume AI](https://www.hume.ai/)**: Emotion-aware voice AI for expressive, natural conversations.
 - **[Murf AI](https://murf.ai/)**: Lifelike AI voiceovers for videos, ads, and e-learning.
 - **[MusicGen](https://github.com/facebookresearch/audiocraft)**: Meta's open-source state-of-the-art text-to-music model.
-- **[PlayHT](https://playht.com/)**: AI text-to-speech and voice cloning with a large voice library.
 - **[Soundraw](https://soundraw.io/)**: Customizable royalty-free AI music by mood, genre, and length.
 - **[Speechify](https://speechify.com/)**: Text-to-speech reader with voice cloning and dubbing.
 - **[Stable Audio](https://stableaudio.com/)**: Stability AI's generative tool for music and sound effects.
@@ -166,26 +169,30 @@ A curated list of the best AI applications and tools, organized by category. Upd
 
 ## AI Productivity & Knowledge
 
+- **[AiBOX](https://aibox.im/)**: Portable single-file installer that downloads, verifies, and configures 48 desktop AI apps on Windows and macOS.
 - **[Beautiful.ai](https://www.beautiful.ai/)**: AI presentation design that auto-formats slides as you build.
-- **[DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)**: Free, source-available (PolyForm Shield) Rust design app. Opens and saves .fig files, runs your coding agent on the file, and ships an MCP server.
+- **[ConvoExport](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle)**: Microsoft Edge extension that exports a single ChatGPT or Claude conversation to Markdown, DOCX, or PDF locally, with no account or upload.
+- **[DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)**: Free, source-available (PolyForm Shield) Rust design app that opens and saves .fig files, runs your coding agent on the file, and ships an MCP server.
+- **[Dutify Hub](https://hub.dutify.ai/)**: AI notetaker that records meetings from a desktop or phone app, with an optional on-device mode.
 - **[Fathom](https://fathom.video/)**: Free AI notetaker that joins Zoom/Meet/Teams and summarizes.
 - **[Fireflies.ai](https://fireflies.ai/)**: AI notetaker across video-conferencing platforms.
 - **[Frank AI Researcher](https://www.hifrank.ai/)**: Voice-first tool that runs AI-moderated voice interviews with a team's own customers, in 50+ languages.
 - **[Gamma](https://gamma.app/)**: Turns prompts into polished presentations, documents, and webpages.
 - **[Heptabase](https://heptabase.com/)**: Visual knowledge management with AI-assisted linking.
-- **[JobEmerge](https://www.jobemerge.work)**: AI career copilot for job-fit analysis, 19-language resume translation, Markdown resume editing, and application tracking.
+- **[JobEmerge](https://www.jobemerge.work/)**: AI career copilot for job-fit analysis, 19-language resume translation, Markdown resume editing, and application tracking.
 - **[Kite](https://kite.new/)**: Design tool where AI agents (Claude, ChatGPT, Cursor, Codex) connect through a hosted MCP server and draw editable UI layers on the canvas your team edits.
 - **[Krisp](https://krisp.ai/)**: AI noise cancellation and voice clarity for calls.
 - **[Mem](https://mem.ai/)**: Notes workspace that auto-organizes and surfaces related information.
-- **[NotebookLM](https://notebooklm.google.com)**: Google's research assistant that answers questions from your sources.
-- **[Notion AI](https://www.notion.so/product/ai)**: AI-powered workspace for notes, docs, wikis, and databases.
+- **[NotebookLM](https://notebook.google.com/)**: Google's research assistant that answers questions from your sources.
+- **[Notion AI](https://www.notion.com/product/ai)**: AI-powered workspace for notes, docs, wikis, and databases.
 - **[Obsidian](https://obsidian.md/)**: Local-first knowledge base of linked notes with AI plugins.
 - **[Otter.ai](https://otter.ai/)**: Records, transcribes, and summarizes meetings with action items.
+- **[Pagora](https://trypagora.com/)**: Converts PDFs, Word docs, spreadsheets, notes, and rough PPTX decks into structured slide decks for live browser presenting or editable PowerPoint export.
 - **[QuestionPunk](https://www.questionpunk.com/)**: Surveys and AI-moderated voice and chat interviews that ask follow-up questions.
 - **[Reclaim.ai](https://reclaim.ai/)**: AI scheduling that optimizes your calendar around tasks.
 - **[SaneBox](https://www.sanebox.com/)**: AI email filtering that prioritizes your inbox automatically.
 - **[Shortwave](https://www.shortwave.com/)**: AI email client that triages and drafts your inbox.
-- **[SummarizAI](https://summarizai.ink/)**: Chrome extension that adds summaries, chapters, chat, and study flashcards to YouTube videos.
+- **[SummarizAI](https://www.summarizai.ink/)**: Chrome extension that adds summaries, chapters, chat, and study flashcards to YouTube videos.
 
 ## AI Automation & Agents
 
@@ -193,26 +200,28 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Agent QA](https://github.com/vostride/agent-qa)**: AI QA agent for natural-language web and mobile tests with persistent test memory.
 - **[agentest](https://github.com/srpadmanabhuni/agentest)**: Open-source, offline pytest plugin and CLI that checks recorded traces of tool-using AI agents for unearned success claims, unapproved writes, prompt injection and personal-data leaks, with no LLM judge.
 - **[Browser Use](https://browser-use.com/)**: Open-source AI agents that control real browsers.
+- **[BulkPublish](https://www.bulkpublish.com/)**: Social media tool that drafts, schedules and publishes posts across 15 social networks, with a hosted MCP server for AI assistants.
 - **[Dify](https://dify.ai/)**: Open-source LLM app platform with visual workflows and RAG.
+- **[FirstSales](https://firstsales.io/)**: AI SDR that finds B2B leads, verifies their email addresses, drafts a personal email per prospect, and sends from warmed mailboxes.
 - **[Flatzer](https://flatzer.com/en)**: AI agent for small businesses that answers customers on the website, WhatsApp and Telegram, books appointments and hands the conversation to a person when needed.
-- **[Flowise](https://flowiseai.com/)**: Open-source drag-and-drop builder for LLM agents.
 - **[Gumloop](https://www.gumloop.com/)**: AI agent builder for marketing, sales, and ops workflows.
 - **[JuzPost](https://www.juzpost.com/)**: Social media scheduler that drafts and schedules posts from inside ChatGPT and Claude through its plugin and MCP server.
 - **[LangGraph](https://www.langchain.com/langgraph)**: LangChain's framework for production-grade agent workflows.
 - **[Make](https://www.make.com/)**: Visual automation for connecting apps and services.
-- **[MimikFlow](https://mimikflow.com/)**: AI SDR that finds hot leads from buying signals and social engagers, reaches out over LinkedIn, email and WhatsApp, and books meetings.
+- **[MimikFlow](https://mimikflow.com/en)**: AI SDR that finds hot leads from buying signals and social engagers, reaches out over LinkedIn, email and WhatsApp, and books meetings.
 - **[Minotauris](https://www.minotauris.app/)**: Desktop agent for macOS, Windows and Linux that works in your own apps, files and browser; extensions add tools, views and routines.
 - **[n8n](https://n8n.io/)**: Open-source workflow automation with AI integrations for 400+ apps.
 - **[OpenClaw](https://openclaw.ai/)**: Open-source personal AI assistant for messaging apps with memory and skills.
 - **[Pickle](https://pickle.com/)**: Personal AI agent for iOS, Android, macOS and Windows that makes phone calls and handles tasks like restaurant and clinic bookings in Korean, English and Japanese.
+- **[Spreadcast](https://spreadcast.app/)**: Social media scheduler that designs branded posts and publishes them to 11 networks, on the web or from Claude and ChatGPT over MCP.
 - **[Sprites](https://www.sprites.ai/)**: AI marketing agent that runs ads across Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple, plus SEO, with every change approved by you.
 - **[Zapier](https://zapier.com/)**: AI automation connecting 6,000+ apps and services.
 
 ## Local & Open Source
 
 - **[Goose](https://block.github.io/goose/)**: Block's open-source coding agent that works with any model, incl. local.
-- **[GPT4All](https://gpt4all.io/)**: Desktop app for running local LLMs offline.
-- **[Jan](https://jan.ai/)**: Offline-first AI assistant that runs models on your device.
+- **[GPT4All](https://www.nomic.ai/gpt4all)**: Desktop app for running local LLMs offline.
+- **[Jan](https://www.jan.ai/)**: Offline-first AI assistant that runs models on your device.
 - **[LibreChat](https://www.librechat.ai/)**: Open-source ChatGPT clone with multi-provider support.
 - **[Lobe Chat](https://lobehub.com/)**: Modern open-source chatbot framework with plugins.
 - **[Nanobot](https://github.com/HKUDS/nanobot)**: Lightweight self-hosted personal AI agent with tools, memory, and MCP.
