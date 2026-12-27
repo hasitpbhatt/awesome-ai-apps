@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 170 AI apps across 11 categories**
+**Total: 171 AI apps across 11 categories**
 
 ## Contents
 
@@ -203,6 +203,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Dify](https://dify.ai/)**: Open-source LLM app platform with visual workflows and RAG.
 - **[FirstSales](https://firstsales.io/)**: AI SDR that finds B2B leads, verifies their email addresses, drafts a personal email per prospect, and sends from warmed mailboxes.
 - **[Flatzer](https://flatzer.com/en)**: AI agent for small businesses that answers customers on the website, WhatsApp and Telegram, books appointments and hands the conversation to a person when needed.
+- **[fone.me](https://www.fone.me/)**: Personal AI agent for iPhone, Android, Mac and the web that answers your calls and messages when you can't, and phones people and businesses for you.
 - **[Gumloop](https://www.gumloop.com/)**: AI agent builder for marketing, sales, and ops workflows.
 - **[JuzPost](https://www.juzpost.com/)**: Social media scheduler that drafts and schedules posts from inside ChatGPT and Claude through its plugin and MCP server.
 - **[LangGraph](https://www.langchain.com/langgraph)**: LangChain's framework for production-grade agent workflows.
