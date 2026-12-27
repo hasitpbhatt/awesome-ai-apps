@@ -139,6 +139,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Luma Dream Machine](https://lumalabs.ai/app)**: Generates realistic videos fast from text and images.
 - **[Marly Studio](https://marly.studio/)**: Turns Twitch, Kick, and TikTok stream VODs into captioned vertical Shorts with AI highlight detection.
 - **[MartLLM](https://martllm.com/)**: One API key and MCP server for AI video, images, music, speech and text from models like Veo, Kling and Seedance, with a price quote before each request.
+- **[Moltum](https://moltum.io/)**: AI video editor that turns long recordings (streams, podcasts, vlogs) into a story-driven YouTube video and Shorts.
 - **[OpusClip](https://www.opus.pro/)**: Extracts viral short clips from long-form videos.
 - **[Pika](https://pika.art/)**: Idea-to-video platform with viral effects and quick edits.
 - **[Plancia](https://plancia.io/)**: Turns a written request into a narrated social video with captions, and dubs videos into 6 languages with optional lip sync, pay per use.
