@@ -60,6 +60,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**: Google's open-source terminal agent with a 1M-token context window.
 - **[GitHub Copilot](https://github.com/features/copilot)**: Real-time code suggestions across editors and IDEs.
 - **[Kilo Code](https://kilo.ai/)**: Open-source editor agent spanning VS Code, JetBrains, and CLI with 500+ models.
+- **[Kitfold](https://kitfold.dev/)**: Multi-page website templates paired with written design rules (`DESIGN.md` + `audit_tokens`) for Claude Code, Cursor, and Codex via remote MCP (`https://mcp.kitfold.dev/mcp`) or ZIP; 3 complete templates free forever.
 - **[Lovable](https://lovable.dev/)**: AI app builder that turns natural-language descriptions into full-stack web apps.
 - **[OpenAI Codex](https://openai.com/codex/)**: OpenAI's coding agent that reads repos, edits code, and opens PRs.
 - **[Qodo](https://www.qodo.ai/)**: AI platform for test generation, code review, and PR quality.
