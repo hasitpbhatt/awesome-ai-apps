@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 170 AI apps across 11 categories**
+**Total: 173 AI apps across 11 categories**
 
 ## Contents
 
@@ -60,6 +60,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**: Google's open-source terminal agent with a 1M-token context window.
 - **[GitHub Copilot](https://github.com/features/copilot)**: Real-time code suggestions across editors and IDEs.
 - **[Kilo Code](https://kilo.ai/)**: Open-source editor agent spanning VS Code, JetBrains, and CLI with 500+ models.
+- **[Kitfold](https://kitfold.dev/)**: Multi-page website templates paired with written design rules (`DESIGN.md` + `audit_tokens`) for Claude Code, Cursor, and Codex via remote MCP (`https://mcp.kitfold.dev/mcp`) or ZIP; 3 complete templates free forever.
 - **[Lovable](https://lovable.dev/)**: AI app builder that turns natural-language descriptions into full-stack web apps.
 - **[OpenAI Codex](https://openai.com/codex/)**: OpenAI's coding agent that reads repos, edits code, and opens PRs.
 - **[Qodo](https://www.qodo.ai/)**: AI platform for test generation, code review, and PR quality.
@@ -150,6 +151,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[VEED](https://www.veed.io/)**: Browser-based AI video editor for captions and repurposing.
 - **[videos.social](https://videos.social/)**: Turns blogs, PDFs, and prompts into editable faceless videos.
 - **[VideoTranslator AI](https://videotranslatorai.com/)**: Translates and dubs videos across 18 languages with BGM preservation, side-by-side subtitle timeline editing, 1080p MP4/SRT/VTT export, and a free 30-second preview.
+- **[VidTidy](https://vidtidy.cn/)**: Freemium AI cleanup for your own/authorized media — subtitle/watermark erase, HD enhance, transcript extraction, AI image/video forgery-trace checks, old-photo restoration and ID-photo background change; 50 free credits on signup.
 
 ## AI Audio & Voice
 
@@ -204,6 +206,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Dify](https://dify.ai/)**: Open-source LLM app platform with visual workflows and RAG.
 - **[FirstSales](https://firstsales.io/)**: AI SDR that finds B2B leads, verifies their email addresses, drafts a personal email per prospect, and sends from warmed mailboxes.
 - **[Flatzer](https://flatzer.com/en)**: AI agent for small businesses that answers customers on the website, WhatsApp and Telegram, books appointments and hands the conversation to a person when needed.
+- **[fone.me](https://www.fone.me/)**: Personal AI agent for iPhone, Android, Mac and the web that answers your calls and messages when you can't, and phones people and businesses for you.
 - **[Gumloop](https://www.gumloop.com/)**: AI agent builder for marketing, sales, and ops workflows.
 - **[JuzPost](https://www.juzpost.com/)**: Social media scheduler that drafts and schedules posts from inside ChatGPT and Claude through its plugin and MCP server.
 - **[LangGraph](https://www.langchain.com/langgraph)**: LangChain's framework for production-grade agent workflows.
