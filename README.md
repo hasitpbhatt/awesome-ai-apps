@@ -73,6 +73,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 
 - **[Brave Search](https://search.brave.com/)**: Independent AI search with a privacy-first approach.
 - **[Consensus](https://consensus.app/)**: Search engine that surfaces evidence from 200M+ research papers.
+- **[GoatHub 58q8](https://www.58q8.com/compare)**: Chinese-language AI tool selection site that verifies free quota, watermark, commercial-use terms and China access against official sources, with 24 workflow scenes and 16-dimension comparisons.
 - **[IdeaHunter](https://ideahunter.today/)**: AI research for startup ideas, market evidence, and MVP scope.
 - **[Kagi](https://kagi.com/)**: Privacy-focused search engine with AI-enhanced results.
 - **[Komo](https://komo.ai/)**: Private, ad-free AI search engine.
