@@ -48,6 +48,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 ## AI Coding
 
 - **[Aider](https://aider.chat/)**: Open-source terminal pair programmer that edits code in your git repo.
+- **[Alook](https://alook.ai/)**: Open-source team and community chat workspace where humans and local AI coding agents (Claude Code, Codex, OpenCode, Cursor CLI) collaborate in shared channels.
 - **[Antigravity](https://antigravity.google/)**: Google's AI-powered IDE where agents plan, write, run, and test code.
 - **[Bolt.new](https://bolt.new/)**: In-browser AI app builder that generates, runs, and deploys full-stack apps.
 - **[Buddy Sandboxes](https://buddy.works/sandboxes)**: Isolated Ubuntu machines in the Buddy.Works cloud where coding agents install, build and run code, with a persistent disk, public endpoints and Claude Code preinstalled.
