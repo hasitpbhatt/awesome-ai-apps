@@ -160,6 +160,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[AssemblyAI](https://www.assemblyai.com/)**: Developer API for speech-to-text and speech understanding.
 - **[Deepgram](https://deepgram.com/)**: Speech recognition and voice AI for transcription and voice agents.
 - **[ElevenLabs](https://elevenlabs.io/)**: Leading ultra-realistic AI voice generation and voice cloning.
+- **[HookReel](https://hookreel.io/)**: 100% browser-local 60fps audio visualizer, synced lyric video maker, MP3-to-MP4 converter, and Spotify Canvas studio with Auto-Hook Finder and unlimited free 720p exports (no sign-up or uploads).
 - **[Hume AI](https://www.hume.ai/)**: Emotion-aware voice AI for expressive, natural conversations.
 - **[Murf AI](https://murf.ai/)**: Lifelike AI voiceovers for videos, ads, and e-learning.
 - **[MusicGen](https://github.com/facebookresearch/audiocraft)**: Meta's open-source state-of-the-art text-to-music model.
