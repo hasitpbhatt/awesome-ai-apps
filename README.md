@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 174 AI apps across 11 categories**
+**Total: 175 AI apps across 11 categories**
 
 ## Contents
 
@@ -94,6 +94,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Craftify](https://craftify.korchasa.dev/)**: iOS Share-sheet actions that translate, correct or summarize text with your own LLM API key.
 - **[DeepL Write](https://www.deepl.com/write)**: Improves phrasing, tone, and clarity of written communication.
 - **[Grammarly](https://www.grammarly.com/)**: Writing assistant for grammar, tone, clarity, and style.
+- **[Humanizer PRO](https://texthumanizer.pro/)**: Rewrites AI-assisted drafts for clarity and natural flow in Everyday, Formal and SEO modes; also available as a ChatGPT app.
 - **[ImagineYourBook](https://www.imagineyourbook.com/)**: Plans and drafts full manuscripts chapter by chapter, with series story bibles and Word/EPUB/Markdown export.
 - **[Jasper](https://www.jasper.ai/)**: AI content platform for marketing copy and SEO at scale.
 - **[Jenni AI](https://jenni.ai/)**: Research and writing assistant tailored for academic papers.
