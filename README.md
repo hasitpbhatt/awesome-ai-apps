@@ -30,6 +30,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Character.AI](https://character.ai/)**: Platform for chatting with millions of user-generated AI characters.
 - **[ChatGPT](https://chatgpt.com/)**: OpenAI's flagship assistant for conversation, writing, coding, and multimodal tasks.
 - **[Claude](https://claude.ai/)**: Anthropic's assistant known for strong reasoning, coding, and long-document analysis.
+- **[DailyFate](https://dahdaw213.github.io/dailyfate-site/)**: Bilingual (EN/ZH) local-first mindfulness and daily reflection PWA with 4 adaptive companion voices, 2-minute atomic habits, 2027 intention tarot/rune/I Ching draws, and built-in crisis guardrails — no signup required.
 - **[DeepSeek](https://chat.deepseek.com/)**: Open-weight chatbot with strong reasoning and coding abilities.
 - **[Gemini](https://gemini.google.com/)**: Google's multimodal assistant integrated across Workspace apps.
 - **[Grok](https://grok.com/)**: xAI's conversational AI with real-time access to X data and a witty style.
