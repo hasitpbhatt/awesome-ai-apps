@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 170 AI apps across 11 categories**
+**Total: 176 AI apps across 11 categories**
 
 ## Contents
 
@@ -42,6 +42,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Quock](https://github.com/matteocelani/quock)**: Open-source iOS client for Ollama Cloud, with sign-in via an ollama.com account and on-device chat history.
 - **[Qwen Chat](https://chat.qwen.ai/)**: Alibaba's multilingual assistant powered by the Qwen model family.
 - **[Replika](https://replika.com/)**: AI companion designed for emotional support and conversation practice.
+- **[Reveries](https://github.com/Eldridge-Frost/reveries)**: Free, local-first Android AI companion that remembers past chats on your device with automatic summarization, no account and no subscription. CC BY-NC-ND source-available.
 - **[Sen](https://apps.apple.com/us/app/sen-ai-mental-wellness/id6818973571)**: iOS wellness companion: listening, mood tracking and guided breathing in English or Vietnamese, with safety checks and verified local helplines.
 
 ## AI Coding
@@ -59,6 +60,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**: Google's open-source terminal agent with a 1M-token context window.
 - **[GitHub Copilot](https://github.com/features/copilot)**: Real-time code suggestions across editors and IDEs.
 - **[Kilo Code](https://kilo.ai/)**: Open-source editor agent spanning VS Code, JetBrains, and CLI with 500+ models.
+- **[Kitfold](https://kitfold.dev/)**: Multi-page website templates paired with written design rules (`DESIGN.md` + `audit_tokens`) for Claude Code, Cursor, and Codex via remote MCP (`https://mcp.kitfold.dev/mcp`) or ZIP; 3 complete templates free forever.
 - **[Lovable](https://lovable.dev/)**: AI app builder that turns natural-language descriptions into full-stack web apps.
 - **[OpenAI Codex](https://openai.com/codex/)**: OpenAI's coding agent that reads repos, edits code, and opens PRs.
 - **[Qodo](https://www.qodo.ai/)**: AI platform for test generation, code review, and PR quality.
@@ -138,6 +140,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Luma Dream Machine](https://lumalabs.ai/app)**: Generates realistic videos fast from text and images.
 - **[Marly Studio](https://marly.studio/)**: Turns Twitch, Kick, and TikTok stream VODs into captioned vertical Shorts with AI highlight detection.
 - **[MartLLM](https://martllm.com/)**: One API key and MCP server for AI video, images, music, speech and text from models like Veo, Kling and Seedance, with a price quote before each request.
+- **[Moltum](https://moltum.io/)**: AI video editor that turns long recordings (streams, podcasts, vlogs) into a story-driven YouTube video and Shorts.
 - **[OpusClip](https://www.opus.pro/)**: Extracts viral short clips from long-form videos.
 - **[Pika](https://pika.art/)**: Idea-to-video platform with viral effects and quick edits.
 - **[Plancia](https://plancia.io/)**: Turns a written request into a narrated social video with captions, and dubs videos into 6 languages with optional lip sync, pay per use.
@@ -148,6 +151,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[VEED](https://www.veed.io/)**: Browser-based AI video editor for captions and repurposing.
 - **[videos.social](https://videos.social/)**: Turns blogs, PDFs, and prompts into editable faceless videos.
 - **[VideoTranslator AI](https://videotranslatorai.com/)**: Translates and dubs videos across 18 languages with BGM preservation, side-by-side subtitle timeline editing, 1080p MP4/SRT/VTT export, and a free 30-second preview.
+- **[VidTidy](https://vidtidy.cn/)**: Freemium AI cleanup for your own/authorized media — subtitle/watermark erase, HD enhance, transcript extraction, AI image/video forgery-trace checks, old-photo restoration and ID-photo background change; 50 free credits on signup.
 
 ## AI Audio & Voice
 
@@ -156,6 +160,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[AssemblyAI](https://www.assemblyai.com/)**: Developer API for speech-to-text and speech understanding.
 - **[Deepgram](https://deepgram.com/)**: Speech recognition and voice AI for transcription and voice agents.
 - **[ElevenLabs](https://elevenlabs.io/)**: Leading ultra-realistic AI voice generation and voice cloning.
+- **[HearYou Voice](https://gethearyou.com)**: Offline AI dictation app for Windows 10/11 that types spoken English or Hebrew at the cursor in any app.
 - **[Hume AI](https://www.hume.ai/)**: Emotion-aware voice AI for expressive, natural conversations.
 - **[Murf AI](https://murf.ai/)**: Lifelike AI voiceovers for videos, ads, and e-learning.
 - **[MusicGen](https://github.com/facebookresearch/audiocraft)**: Meta's open-source state-of-the-art text-to-music model.
@@ -202,6 +207,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Dify](https://dify.ai/)**: Open-source LLM app platform with visual workflows and RAG.
 - **[FirstSales](https://firstsales.io/)**: AI SDR that finds B2B leads, verifies their email addresses, drafts a personal email per prospect, and sends from warmed mailboxes.
 - **[Flatzer](https://flatzer.com/en)**: AI agent for small businesses that answers customers on the website, WhatsApp and Telegram, books appointments and hands the conversation to a person when needed.
+- **[fone.me](https://www.fone.me/)**: Personal AI agent for iPhone, Android, Mac and the web that answers your calls and messages when you can't, and phones people and businesses for you.
 - **[Grades.com](https://www.grades.com/)**: Review management tool that brings a business's reviews from Google, Facebook, BBB and other sites into one inbox, drafts replies with AI, and works from Claude and other AI assistants through a hosted MCP server.
 - **[Gumloop](https://www.gumloop.com/)**: AI agent builder for marketing, sales, and ops workflows.
 - **[JuzPost](https://www.juzpost.com/)**: Social media scheduler that drafts and schedules posts from inside ChatGPT and Claude through its plugin and MCP server.
