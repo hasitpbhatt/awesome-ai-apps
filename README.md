@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 174 AI apps across 11 categories**
+**Total: 175 AI apps across 11 categories**
 
 ## Contents
 
@@ -160,6 +160,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[AssemblyAI](https://www.assemblyai.com/)**: Developer API for speech-to-text and speech understanding.
 - **[Deepgram](https://deepgram.com/)**: Speech recognition and voice AI for transcription and voice agents.
 - **[ElevenLabs](https://elevenlabs.io/)**: Leading ultra-realistic AI voice generation and voice cloning.
+- **[HearYou Voice](https://gethearyou.com)**: Offline AI dictation app for Windows 10/11 that types spoken English or Hebrew at the cursor in any app.
 - **[Hume AI](https://www.hume.ai/)**: Emotion-aware voice AI for expressive, natural conversations.
 - **[Murf AI](https://murf.ai/)**: Lifelike AI voiceovers for videos, ads, and e-learning.
 - **[MusicGen](https://github.com/facebookresearch/audiocraft)**: Meta's open-source state-of-the-art text-to-music model.
