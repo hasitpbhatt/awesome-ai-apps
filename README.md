@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 177 AI apps across 11 categories**
+**Total: 178 AI apps across 11 categories**
 
 ## Contents
 
@@ -219,6 +219,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[n8n](https://n8n.io/)**: Open-source workflow automation with AI integrations for 400+ apps.
 - **[OpenClaw](https://openclaw.ai/)**: Open-source personal AI assistant for messaging apps with memory and skills.
 - **[Pickle](https://pickle.com/)**: Personal AI agent for iOS, Android, macOS and Windows that makes phone calls and handles tasks like restaurant and clinic bookings in Korean, English and Japanese.
+- **[Shelf Travel](https://tripshelf.pages.dev/connect/)**: Hosted travel MCP server that gives AI assistants day-by-day trip plans for Korea and 21 other countries, with estimated costs, duty-free rules, and booking links.
 - **[Spreadcast](https://spreadcast.app/)**: Social media scheduler that designs branded posts and publishes them to 11 networks, on the web or from Claude and ChatGPT over MCP.
 - **[Sprites](https://www.sprites.ai/)**: AI marketing agent that runs ads across Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple, plus SEO, with every change approved by you.
 - **[Zapier](https://zapier.com/)**: AI automation connecting 6,000+ apps and services.
