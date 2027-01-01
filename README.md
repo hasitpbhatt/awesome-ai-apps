@@ -79,6 +79,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Perplexity](https://www.perplexity.ai/)**: AI search engine that answers with cited sources in real time.
 - **[Phind](https://www.phind.com/)**: AI search engine tailored for developers and technical questions.
 - **[You.com](https://you.com/)**: Privacy-centric AI search with customizable answers.
+- **[BotsTest AI Lab](https://ai.botstest.com/)**: Free in-browser 3D robotics and embodied-AI simulation environment with 74 MuJoCo Menagerie robots, 41 Easy/Medium/Hard RL and control tasks, and 18 VLA policy benchmarks.
 
 ## AI Search Visibility
 
