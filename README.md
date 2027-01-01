@@ -192,6 +192,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Otter.ai](https://otter.ai/)**: Records, transcribes, and summarizes meetings with action items.
 - **[Pagora](https://trypagora.com/)**: Converts PDFs, Word docs, spreadsheets, notes, and rough PPTX decks into structured slide decks for live browser presenting or editable PowerPoint export.
 - **[QuestionPunk](https://www.questionpunk.com/)**: Surveys and AI-moderated voice and chat interviews that ask follow-up questions.
+- **[ReMynd](https://remyndai.com/)**: macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 - **[Reclaim.ai](https://reclaim.ai/)**: AI scheduling that optimizes your calendar around tasks.
 - **[SaneBox](https://www.sanebox.com/)**: AI email filtering that prioritizes your inbox automatically.
 - **[Shortwave](https://www.shortwave.com/)**: AI email client that triages and drafts your inbox.
