@@ -66,6 +66,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Qodo](https://www.qodo.ai/)**: AI platform for test generation, code review, and PR quality.
 - **[Replit Agent](https://replit.com/ai)**: Browser-based AI platform that builds and deploys apps from prompts.
 - **[Sandscale](https://sandscale.dev/)**: Hosted Firecracker microVM sandboxes where AI coding agents run code, reachable over a remote MCP server with per-tool policies and an audit log.
+- **[Teapot Router](https://teapotrouter.com/)**: Claude and GPT API gateway with one key for OpenAI- and Anthropic-compatible endpoints, per-request billing records and a public price list.
 - **[v0](https://v0.app/)**: Generative UI tool that turns prompts into production-ready React/Next.js code.
 - **[YYLO](https://github.com/yylo-dev/yylo)**: Open-source command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries.
 
