@@ -39,7 +39,6 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Meta AI](https://www.meta.ai/)**: Meta's assistant built into Facebook, Instagram, and WhatsApp.
 - **[Okroh](https://okroh.com/)**: Private AI chat app for Mac and Windows that keeps chats and memory encrypted on your computer and works with Claude, GPT and other models.
 - **[Poe](https://poe.com/)**: Quora's aggregator for accessing and comparing multiple AI models in one place.
-- **[Quock](https://github.com/matteocelani/quock)**: Open-source iOS client for Ollama Cloud, with sign-in via an ollama.com account and on-device chat history.
 - **[Qwen Chat](https://chat.qwen.ai/)**: Alibaba's multilingual assistant powered by the Qwen model family.
 - **[Replika](https://replika.com/)**: AI companion designed for emotional support and conversation practice.
 - **[Reveries](https://github.com/Eldridge-Frost/reveries)**: Free, local-first Android AI companion that remembers past chats on your device with automatic summarization, no account and no subscription. CC BY-NC-ND source-available.
@@ -234,6 +233,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Ollama](https://ollama.com/)**: Run large language models locally with one command.
 - **[Open WebUI](https://openwebui.com/)**: Self-hosted web interface for local LLMs through Ollama.
 - **[OpenHands](https://openhands.dev/)**: Open-source platform for autonomous, sandboxed coding agents.
+- **[Quock](https://github.com/matteocelani/quock)**: Privacy-first, open-source Ollama app for iPhone, iPad and Mac, with small models running on the device, offline and with no account.
 
 ---
 
